@@ -24,10 +24,9 @@
 		<servlet.version>4.0.1</servlet.version>
 		<json.version>20250517</json.version>
 
-		<!-- Sonar: credentials kept in the pom -->
+		<!-- Sonar: authenticate with a token -->
 		<sonar.host.url>http://54.224.156.203:9000</sonar.host.url>
-		<sonar.login>admin</sonar.login>
-		<sonar.password>Password@123</sonar.password>
+		<sonar.token>sqa_853d202c1adace8fbcefc74f5dce6599e5b529f5</sonar.token>
 
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
