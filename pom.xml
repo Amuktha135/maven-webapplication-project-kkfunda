@@ -25,7 +25,7 @@
 		<json.version>20250517</json.version>
 
 		<!-- Sonar: authenticate with a token -->
-		<sonar.host.url>http://98.91.223.96:9000</sonar.host.url>
+		<sonar.host.url>http://54.198.123.146:9000</sonar.host.url>
 		<sonar.token>sqa_853d202c1adace8fbcefc74f5dce6599e5b529f5</sonar.token>
 
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -90,12 +90,12 @@
 		<repository>
 			<id>nexus</id>
 			<name>KK FUNDA Releases Nexus Repository</name>
-			<url>http://54.224.254.105:8081/repository/jio-release/</url>
+			<url>http://54.162.75.144:8081/repository/jio-release/</url>
 		</repository>
 		<snapshotRepository>
 			<id>nexus</id>
 			<name>KK FUNDA Snapshot Nexus Repository</name>
-			<url>http://54.224.254.105:8081/repository/jio-snapshot/</url>
+			<url>http://54.162.75.144:8081/repository/jio-snapshot/</url>
 		</snapshotRepository>
 	</distributionManagement>
 
