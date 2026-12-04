@@ -26,7 +26,7 @@ pipeline {
        } //nexus close
        stage ('deploy to tomcat') {
         steps{
-            deploy adapters: [tomcat9(alternativeDeploymentContext: '', credentialsId: 'tomcat', path: '', url: 'http://http://100.48.197.30:8080')], contextPath: null, war: '**/maven-web-application.war'
+            deploy adapters: [tomcat9(alternativeDeploymentContext: '', credentialsId: 'tomcat', path: '', url: 'http://100.48.197.30:8080')], contextPath: null, war: '**/maven-web-application.war'
         }
        }
     }  //stages close
